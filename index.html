@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMINA - Салон красоты</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/images/logo.png">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">LUMINA</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Главная</a></li>
+                <li><a href="#services" class="nav-link">Услуги</a></li>
+                <li><a href="#about" class="nav-link">О нас</a></li>
+                <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный раздел -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Погрузитесь в мир<span class="highlight"> красоты</span></h1>
+            <p>Идеальное сочетание современных технологий и традиционных методов ухода за кожей и волосами</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Записаться</button>
+                <button class="btn btn-outline">Узнать больше</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D модель раздела -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <p class="section-subtitle">Индивидуальный подход к каждому клиенту</p>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-3d-model" id="model1">
+                        <!-- 3D модель будет здесь -->
+                    </div>
+                    <h3>Массаж лица</h3>
+                    <p>Релаксирующий и омолаживающий массаж, который улучшает кровообращение и тонус кожи.</p>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-3d-model" id="model2"></div>
+                    <h3>Лимфодренаж</h3>
+                    <p>Специальная техника, которая устраняет отеки и способствует здоровому внешнему виду.</p>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-3d-model" id="model3"></div>
+                    <h3>Косметология</h3>
+                    <p>Современные методы ухода для решения проблем кожи и омоложения.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">О салоне LUMINA</h2>
+                    <p>Салон красоты LUMINA - это место, где современные технологии встречаются с традициями ухода за собой. Мы предлагаем индивидуальный подход к каждому клиенту и используем только проверенные методики.</p>
+                    <p>Наши специалисты обладают высокой квалификацией и постоянно совершенствуют свои навыки, чтобы предоставлять лучшие услуги по уходу за кожей и волосами.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-text">Лет опыта</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5000+</span>
+                            <span class="stat-text">Довольных клиентов</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-3d-model" id="about-model"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Галерея работ</h2>
+            <p class="section-subtitle">Прекрасные результаты наших клиентов</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="assets/images/gallery1.jpg" alt="Работа 1" class="gallery-img">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/images/gallery2.jpg" alt="Работа 2" class="gallery-img">
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="assets/images/gallery3.jpg" alt="Работа 3" class="gallery-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <p class="section-subtitle">Свяжитесь с нами для записи</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Информация</h3>
+                    <ul>
+                        <li><strong>Адрес:</strong> г. Москва, ул. Садовая 12</li>
+                        <li><strong>Телефон:</strong> +7 (495) 123-45-67</li>
+                        <li><strong>Email:</strong> info@lumina-salon.ru</li>
+                        <li><strong>Режим работы:</strong> Пн-Вс: 10:00 - 22:00</li>
+                    </ul>
+                    
+                    <div class="map-placeholder">
+                        <!-- Карта будет здесь -->
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <h3>Записаться на процедуру</h3>
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Телефон" required>
+                    <textarea placeholder="Сообщение" rows="4"></textarea>
+                    <button type="submit" class="btn btn-primary">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">LUMINA</div>
+                <p>Салон красоты & Spa-салон</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

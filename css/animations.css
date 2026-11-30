@@ -1,0 +1,134 @@
+/* Анимации для страницы */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    
+    50% {
+        transform: translateY(-20px);
+    }
+    
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    
+    50% {
+        transform: scale(1.05);
+        opacity: 0.8;
+    }
+    
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes rotate3d {
+    from {
+        transform: rotateY(0deg) rotateX(0deg);
+    }
+    
+    to {
+        transform: rotateY(360deg) rotateX(360deg);
+    }
+}
+
+/* Эффекты для 3D моделей */
+.model-container {
+    perspective: 1000px;
+    position: relative;
+    height: 250px;
+}
+
+.model-3d {
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease;
+}
+
+.model-3d:hover {
+    transform: rotateY(15deg) rotateX(-10deg);
+}
+
+/* Анимации элементов */
+[data-aos] {
+    opacity: 0;
+    visibility: hidden;
+}
+
+[data-aos].aos-animate {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Плавный переход между секциями */
+.section-transition {
+    position: relative;
+    overflow: hidden;
+}
+
+.section-transition::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(74, 61, 156, 0.2), transparent);
+    transition: all 1s ease;
+}
+
+.section-transition:hover::before {
+    left: 100%;
+}
+
+/* Эффект "Glass Morphism" */
+.glass-effect {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Анимация для навигации */
+.nav-link:hover {
+    color: #4a3d9c;
+    transform: translateY(-2px);
+}
+
+/* Эффект звездочек при переходе */
+.star-float {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M97.64,38.54l-30.92-4.35L50,4.27l-16.72,29.92L2.36,38.54l22.54,15.95L25,75.73l25-17.92l25,17.92l2.48-31.24Z" fill="%234a3d9c"/></svg>');
+    background-size: contain;
+    animation: float 6s infinite ease-in-out;
+}
+
+/* Плавная прокрутка */
+html {
+    scroll-behavior: smooth;
+}
